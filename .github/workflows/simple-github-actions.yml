@@ -1,0 +1,22 @@
+name: Simple Test Workflow
+
+on: push
+
+jobs:
+  run-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v3
+
+      - name: print a message
+        run: echo "Hello Peter! Your first Github Action is running successfully ******"
+
+      - name: List files in the repo
+        run: ls -la
+
+      - name: Show current date/time
+        run: date
+
+
